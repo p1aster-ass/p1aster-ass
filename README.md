@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./lightning-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./lightning-light.svg">
+  <img alt="Lightning" src="./lightning-light.svg" width="100%">
+</picture>
+
 # Ari Segal
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/p1aster-ass)

@@ -1,36 +1,45 @@
-# Ari Segal
-**Software Engineering & Systems** — Low-Level · ML 
-
-### About
-High school STEM senior (10-unit Software Engineering & 5-unit Physics + Research Thesis) focused on building practical software across low-level systems, machine learning, and mobile development.
-
-- Exploring **systems architecture**, data structures, and low-level programming
-- Applying **machine learning** to real-world physical data
-- Building end-to-end applications from model training to UI
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=E4E4E7&center=true&vCenter=true&width=600&lines=%3E+whoami;Ari+Segal+%E2%80%94+Systems+%26+ML;Assembly+%C2%B7+Python+%C2%B7+Java+%C2%B7+C%23+%C2%B7+SQL" alt="Typing SVG" />
+  </a>
+</div>
 
 ---
 
-### Technical Stack
-![Assembly](https://img.shields.io/badge/Assembly_(x86)-18181b?style=flat-square)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-18181b?style=flat-square&logo=scikit-learn&logoColor=white)
-![Python](https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-18181b?style=flat-square&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-18181b?style=flat-square)
-![Databases & SQL](https://img.shields.io/badge/Databases_%26_SQL-18181b?style=flat-square&logo=postgresql&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-18181b?style=flat-square&logo=androidstudio&logoColor=white)
-![Git](https://img.shields.io/badge/Git-18181b?style=flat-square&logo=git&logoColor=white)
+### `ari_segal.asm`
+```nasm
+section .data
+    name        db "Ari Segal", 0
+    role        db "STEM Senior | 10u Software Eng. & 5u Physics", 0
+    focus       db "Low-Level Systems, Machine Learning, Android", 0
+    languages   db "x86 Assembly, Python, Java, C#, SQL", 0
+    tools       db "ML, Databases, Android Studio, Git", 0
+    discord     db "plasterari", 0
+
+section .text
+    global _start
+
+_start:
+    ; currently building:
+    ;   [1] PreBolt     -> Real-time lightning prediction (Python ML + Java Android)
+    ;   [2] FinDuo      -> Competitive gaming matchmaking platform
+    ;   [3] UnderCooked -> Custom-rendered Android kitchen game
+    ;
+    ; status: exploring systems architecture & data structures
+    ret
+```
 
 ---
 
-### Selected Projects
-
-| Project | Description | Tech |
-| :--- | :--- | :--- |
-| **[PreBolt](https://github.com/p1aster-ass)** | Real-time lightning prediction Android app powered by a custom ML model trained on meteorological datasets, based on my 5-unit Physics thesis. | `Java` `Python` `ML` `Android` |
-| **[FinDuo](https://github.com/Project-ASID)** | Matchmaking platform built for competitive gamers to find duo partners and squads. | `Web` `Git` |
-| **[UnderCooked](https://github.com/p1aster-ass)** | Single-player kitchen management game for Android featuring custom rendering, state logic, and animations. | `Java` `Android Studio` |
+### Stack
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=py,java,cs,androidstudio,git,mysql&theme=dark" />
+</div>
 
 ---
 
-### Contact
-![Discord](https://img.shields.io/badge/Discord-plasterari-18181b?style=flat-square&logo=discord&logoColor=white)
+### GitHub Activity
+<div align="center">
+  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=p1aster-ass&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
+  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=p1aster-ass&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" />
+</div>

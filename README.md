@@ -1,5 +1,5 @@
 # Ari Segal
-**Software Engineering & Systems** — Low-Level · ML · Full-Stack
+**Software Engineering & Systems** — Low-Level · ML 
 
 ### About
 High school STEM senior (10-unit Software Engineering & 5-unit Physics + Research Thesis) focused on building practical software across low-level systems, machine learning, and mobile development.

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 110" width="840" height="110">
+  <defs>
+    <filter id="glowD" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .b1 { opacity: 0; animation: s1 6.5s linear infinite; }
+    .b2 { opacity: 0; animation: s2 6.5s linear infinite; }
+    .b3 { opacity: 0; animation: s3 6.5s linear infinite; }
+
+    @keyframes s1 {
+      0%, 14% { opacity: 0; }
+      15%     { opacity: 1; }
+      16.2%   { opacity: 0.15; }
+      17.5%   { opacity: 1; }
+      21%     { opacity: 0; }
+      100%    { opacity: 0; }
+    }
+    @keyframes s2 {
+      0%, 52% { opacity: 0; }
+      53%     { opacity: 1; }
+      54.2%   { opacity: 0.2; }
+      55.5%   { opacity: 1; }
+      59%     { opacity: 0; }
+      100%    { opacity: 0; }
+    }
+    @keyframes s3 {
+      0%, 79% { opacity: 0; }
+      80%     { opacity: 1; }
+      81.2%   { opacity: 0.1; }
+      82.5%   { opacity: 0.95; }
+      86%     { opacity: 0; }
+      100%    { opacity: 0; }
+    }
+  </style>
+
+  
+  <g class="b1" filter="url(#glowD)">
+    <path d="M195 0 L176 28 L190 34 L166 70 L178 75 L154 108" fill="none" stroke="#38bdf8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M176 28 L150 48 L142 60" fill="none" stroke="#7dd3fc" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M166 70 L196 86" fill="none" stroke="#7dd3fc" stroke-width="1.8" stroke-linecap="round" />
+    <path d="M195 0 L176 28 L190 34 L166 70 L178 75 L154 108" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="154" cy="104" r="6" fill="#38bdf8" opacity="0.65" />
+  </g>
+
+  
+  <g class="b2" filter="url(#glowD)">
+    <path d="M510 0 L528 26 L514 33 L542 68 L528 74 L554 108" fill="none" stroke="#38bdf8" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M528 26 L556 44 L568 56" fill="none" stroke="#7dd3fc" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M542 68 L512 88" fill="none" stroke="#7dd3fc" stroke-width="2" stroke-linecap="round" />
+    <path d="M510 0 L528 26 L514 33 L542 68 L528 74 L554 108" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="554" cy="104" r="7" fill="#38bdf8" opacity="0.65" />
+  </g>
+
+  
+  <g class="b3" filter="url(#glowD)">
+    <path d="M715 0 L698 30 L710 36 L688 74 L700 80 L680 108" fill="none" stroke="#38bdf8" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M698 30 L674 52" fill="none" stroke="#7dd3fc" stroke-width="2" stroke-linecap="round" />
+    <path d="M715 0 L698 30 L710 36 L688 74 L700 80 L680 108" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="680" cy="104" r="5" fill="#38bdf8" opacity="0.65" />
+  </g>
+</svg>
